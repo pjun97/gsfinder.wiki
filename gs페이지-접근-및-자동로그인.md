@@ -5,7 +5,7 @@ driver.get("http://sw.tta.or.kr/@controlby/login.jsp")
 
 
 #2. 로그인
-driver.find_element(By.NAME, 'id').send_keys('') <A>
+driver.find_element(By.NAME, 'id').send_keys('') <br/>
 driver.find_element(By.NAME, 'pw').send_keys('')
 driver.find_element(By.XPATH, '//*[@id="boxLogin"]/input').click()
 time.sleep(1)
