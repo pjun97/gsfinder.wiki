@@ -12,4 +12,3 @@ time.sleep(1)
 driver.find_element(By.XPATH,'//*[@id="box-menu"]/ul/li[2]/dl/dd[1]/a').click()
 time.sleep(1)
 
-### 보안을 위해, 실제 ID, PW 는 제외하고 업로드 하였습니다. 
