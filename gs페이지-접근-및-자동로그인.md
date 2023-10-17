@@ -11,7 +11,7 @@ driver.get("http://sw.tta.or.kr/@controlby/login.jsp")
 driver.find_element(By.NAME, 'id').send_keys('') 
 driver.find_element(By.NAME, 'pw').send_keys('') 
 driver.find_element(By.XPATH, '//*[@id="boxLogin"]/input').click() 
-time.sleep(1) <br/>
+time.sleep(1) 
 driver.find_element(By.XPATH,'//*[@id="box-menu"]/ul/li[2]/dl/dd[1]/a').click() 
 time.sleep(1)
 ```
