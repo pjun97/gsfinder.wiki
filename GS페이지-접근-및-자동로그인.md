@@ -15,3 +15,4 @@ time.sleep(1)
 driver.find_element(By.XPATH,'//*[@id="box-menu"]/ul/li[2]/dl/dd[1]/a').click() 
 time.sleep(1)
 ```
+![자동 로그인](https://github.com/pjun97/gsfinder/assets/148047176/6f692996-bccd-4961-baa5-48ec463227ea)
